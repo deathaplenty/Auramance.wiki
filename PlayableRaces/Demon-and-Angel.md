@@ -40,6 +40,3 @@ Each affinity should change gameplay in some way.
 Players can make spirit rolls to attempt to resist their affinity effect for 24 hours. A character with max spirit chooses when the effect takes place (can't toggle during combat).
 
 If gameplay effects aren't preffered, treat these affinities as a roleplay guide/alignment. If you are just using these for roleplay, feel free to make your affinity any strong emotion or ideal you can think of.
-
-## Guardian Angel
-These characters can have a Guardian Angel trait in which they must protect another player character at all costs.
