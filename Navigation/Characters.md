@@ -20,5 +20,5 @@
 # Species
 - [Human](https://github.com/deathaplenty/Auramance/wiki/Human)
 - [Elf](https://github.com/deathaplenty/Auramance/wiki/Elf)
-- [Demon/Angel](https://github.com/deathaplenty/Auramance/wiki/DemonAngel)
+- [Demon/Angel](https://github.com/deathaplenty/Auramance/wiki/Demon-and-Angel)
 - [Moonsaber](https://github.com/deathaplenty/Auramance/wiki/Moonsaber)
