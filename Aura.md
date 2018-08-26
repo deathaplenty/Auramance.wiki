@@ -1,15 +1,13 @@
-## Flavor (Need better flavor text)
-The Aura will always work towards an equilibrium point. If the Aura is higher than equilibrium, it will dump its energies into the environment (Etherial Fae gain health; Mana vessels may fill). If the Aura is lower than equilibrium, it will draw energies from the environment into itself (Etherial Fae take damage; Mana vessels can empty)
+## Summary
+The Aura is an atmosphere of magic. Entities can draw upon this energy, and the Aura will replenish itself naturally over time.
 
 ## Game Rules
 ### Entering an Area
 Roll 1d20 for current Aura level
-Create a 10-slot chance table for Aura events. Starting at 1, count your etherial party members. Then, fill the rest of the slots with random etherial Fae.
-
 
 ### Maximum
-maximum is always 20.
-If the current Aura is 0, a random etherial will be damaged if a spell is cast.
+maximum is always 20, unless the DM wants to change it, perhaps for a story-driven reason.
+If the current Aura is 0, a random ethereal Fae will be damaged if a spell is cast.
 
 ### Aura Regeneration
 Aura Regeneration is a fixed value based on moon phase.
@@ -22,7 +20,12 @@ Aura Regeneration is a fixed value based on moon phase.
 |Gibbous Moon  |3         |
 |Full Moon     |4         |
 
-Aura regeneration happens at the end of every turn.
+Aura regeneration happens at the end of every round (everyone has had a turn).
 
 ### Casting from the Aura
-You can always cast a spell, even if Aura is at zero. However, for every point of magic used that isn't in the Aura, a random etherial creature will take damage. Each point is distributed randomly. This means that up to x number of etherial creatures will be damaged and will be on their way to do harm to you.
+You can always cast a spell, even if Aura is at zero. However, for every point of magic used that isn't in the Aura, etherial creatures will take damage. Each point is distributed semi-randomly, starting from a random value, then going in order. Etherial creatures damaged this way will be upset and will be on their way to do harm to you.
+
+### Aura Overtax Damage
+To do overtax damage to ethereals, first assign numbers to your ethereal party members starting from 1. Roll a d10. Starting at that value, apply 1 point of damage for every entity in ascending order, wrapping back to 1 if necessary, until you run out of damage to deal. For empty values, generate new ethereals, assign them that value, then damage them.
+
+An example: https://docs.google.com/spreadsheets/d/1Gem4ZBmHrYE5lJblRi9c_BoPZiWukroaM8334p33NVs/edit#gid=0
