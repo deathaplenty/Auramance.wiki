@@ -1,4 +1,3 @@
-# Language
 ## Level 0
 The character has no knowledge of the language. All checks for this language will fail, and the character will not be able to understand anyone speaking in this language.
 

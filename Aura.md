@@ -1,4 +1,3 @@
-# Aura
 ## Flavor (Need better flavor text)
 The Aura will always work towards an equilibrium point. If the Aura is higher than equilibrium, it will dump its energies into the environment (Etherial Fae gain health; Mana vessels may fill). If the Aura is lower than equilibrium, it will draw energies from the environment into itself (Etherial Fae take damage; Mana vessels can empty)
 

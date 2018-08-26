@@ -1,4 +1,3 @@
-# Skills
 This game works on a skill-based system. Each skill ranges from 0-10, where 0 means you have absolutely no ability to perform said skill and 10 means that you are a master of that skill.
 
 If a skill has a 0 value, it cannot be performed, gives no bonuses, cannot successfully roll, etc.
