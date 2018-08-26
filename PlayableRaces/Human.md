@@ -1,4 +1,3 @@
-# Humans
 ## Summary
 Generic
 
@@ -11,4 +10,4 @@ Generic
 - Empty-handed -2
 - One-handed +1
 - Throwing +1
-- 
+-
