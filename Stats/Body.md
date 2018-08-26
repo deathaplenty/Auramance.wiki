@@ -1,0 +1,9 @@
+# Body
+This is a measure of a character's physical capacity. This stat will determine what kinds of equipment a character can use, how much they can carry, provides a damage bonus for physical skills, and determines maximum throwing range.
+
+## What you get per point of Body
+- 10 pounds of carry weight, including equipment
+- 1 unit of throwing distance
+
+## What you get per two points of Body
+- 1 bonus damage for physical skills
