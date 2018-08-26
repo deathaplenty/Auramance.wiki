@@ -1,20 +1,2 @@
-# [Stats](https://github.com/deathaplenty/Auramance/wiki/Stats)
-- [Health](https://github.com/deathaplenty/Auramance/wiki/Health)
-- [Body](https://github.com/deathaplenty/Auramance/wiki/Body)
-- [Mind](https://github.com/deathaplenty/Auramance/wiki/Mind)
-- [Spirit](https://github.com/deathaplenty/Auramance/wiki/Spirit)
-
-# [Skills](https://github.com/deathaplenty/Auramance/wiki/Skills)
-## Magic
-- [Auramancy](https://github.com/deathaplenty/Auramance/wiki/Auramancy)
-- [Consultation](https://github.com/deathaplenty/Auramance/wiki/Consultation)
-- [Development](https://github.com/deathaplenty/Auramance/wiki/Development)
-- [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
-## Physical
-- [Empty-Handed](https://github.com/deathaplenty/Auramance/wiki/Empty-Handed)
-- [One-Handed](https://github.com/deathaplenty/Auramance/wiki/One-Handed)
-- [Two-Handed](https://github.com/deathaplenty/Auramance/wiki/Two-Handed)
-- [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
-## Ranged
-- [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
-- [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
+- [Characters](https://github.com/deathaplenty/Auramance/wiki/Characters)
+- [Mechanics](https://github.com/deathaplenty/Auramance/wiki/Mechanics)
