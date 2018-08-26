@@ -17,3 +17,8 @@
 ## Ranged
 - [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
 - [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
+# Species
+- [Human](https://github.com/deathaplenty/Auramance/wiki/Human)
+- [Elf](https://github.com/deathaplenty/Auramance/wiki/Elf)
+- [Demon/Angel](https://github.com/deathaplenty/Auramance/wiki/DemonAngel)
+- [Moonsaber](https://github.com/deathaplenty/Auramance/wiki/Moonsaber)
