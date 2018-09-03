@@ -5,5 +5,5 @@ It is impossible to counterfeit one of these coins, but it is possible to make n
 # Details
 - Each coin weighs 120 grams
 - Each piece weighs 20 grams
-- Per point of strength, you could carry 37 and a half coins
-- For max strength, you could carry 375 coins.
+- Per point of strength, you could carry 50 coins
+- For max strength, you could carry 500 coins.
