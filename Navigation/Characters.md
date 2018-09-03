@@ -26,3 +26,5 @@
 - [Elf](https://github.com/deathaplenty/Auramance/wiki/Elf)
 - [Demon/Angel](https://github.com/deathaplenty/Auramance/wiki/Demon-and-Angel)
 - [Moonsaber](https://github.com/deathaplenty/Auramance/wiki/Moonsaber)
+# Miscellaneous 
+- [Inventory](https://github.com/deathaplenty/Auramance/wiki/Inventory)
