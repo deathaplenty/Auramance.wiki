@@ -4,7 +4,10 @@ A dangerous and powerful spell. The simple utterance of a specific word with mal
 Kills user and target
 
 # Mana Cost
-20
+20 per turn
+
+# Turns
+1
 
 # Requirements
 Auramancy 3
