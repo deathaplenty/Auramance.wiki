@@ -1,3 +1,7 @@
+# Creation
+- For stats, either roll a d10 for each stat or allocate 15 points total however you wish
+- For skills, you get 4 skill points. Skills with a 0 can never be increased via level-up. The reasoning here is that a 0 represents absolutely no knowledge of the skill, so there's no based to build upon.
+- Health is fixed. Refer to race pages. Elves have 18, humans have 20.
 # [Stats](https://github.com/deathaplenty/Auramance/wiki/Stats)
 - [Health](https://github.com/deathaplenty/Auramance/wiki/Health)
 - [Strength](https://github.com/deathaplenty/Auramance/wiki/Strength)
