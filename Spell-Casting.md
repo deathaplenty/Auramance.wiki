@@ -1,0 +1,1 @@
+Casting spells takes time and mana. Each spell should have a number of turns required and a total mana cost. Divide the mana cost by the number of turns to find out how much mana from the Aura to deduct per turn.
