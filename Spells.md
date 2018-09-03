@@ -1,0 +1,15 @@
+Spells are a structured and formulaic way to use magical energies. If you have any auramancy capability, then you can use spells directly. If you're more of the kind of adventurer to ask for the aid of the magical creatures nearby (consultation), You will be choosing the spells they can use.
+
+# Offensive
+- [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
+- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/PWDeath)
+- [Silence](https://github.com/deathaplenty/Auramance/wiki/Silence)
+- [Charm](https://github.com/deathaplenty/Auramance/wiki/Charm)
+# Defensive
+- [Healing](https://github.com/deathaplenty/Auramance/wiki/Healing)
+- [Resurrection](https://github.com/deathaplenty/Auramance/wiki/Resurrection)
+- [Absorption](https://github.com/deathaplenty/Auramance/wiki/Absorption)
+- [Nullification](https://github.com/deathaplenty/Auramance/wiki/Nullification)
+# Utility
+- [Dispel](https://github.com/deathaplenty/Auramance/wiki/Dispel)
+- [Divine](https://github.com/deathaplenty/Auramance/wiki/Divine)
