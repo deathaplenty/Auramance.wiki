@@ -4,4 +4,4 @@ The most basic of protective gear, Leather armor provides a small passive reduct
 - -1 damage from most sources
 - -2 damage from blunt force
 # Weight
-20 kg
+15 kg
