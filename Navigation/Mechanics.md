@@ -1,3 +1,4 @@
 - [Aura](https://github.com/deathaplenty/Auramance/wiki/Aura)
 - [Checks](https://github.com/deathaplenty/Auramance/wiki/Checks)
 - [Classes](https://github.com/deathaplenty/Auramance/wiki/Classes)
+- [Saving Throws](https://github.com/deathaplenty/Auramance/wiki/Saving-Throws)
