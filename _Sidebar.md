@@ -1,2 +1,3 @@
 - [Characters](https://github.com/deathaplenty/Auramance/wiki/Characters)
 - [Mechanics](https://github.com/deathaplenty/Auramance/wiki/Mechanics)
+- [Spells](https://github.com/deathaplenty/Auramance/wiki/Spells)
