@@ -28,3 +28,4 @@
 - [Moonsaber](https://github.com/deathaplenty/Auramance/wiki/Moonsaber)
 # Miscellaneous 
 - [Inventory](https://github.com/deathaplenty/Auramance/wiki/Inventory)
+- [Equipment](https://github.com/deathaplenty/Auramance/wiki/Equipment)
