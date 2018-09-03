@@ -1,7 +1,7 @@
 # [Stats](https://github.com/deathaplenty/Auramance/wiki/Stats)
 - [Health](https://github.com/deathaplenty/Auramance/wiki/Health)
-- [Body](https://github.com/deathaplenty/Auramance/wiki/Body)
-- [Mind](https://github.com/deathaplenty/Auramance/wiki/Mind)
+- [Strength](https://github.com/deathaplenty/Auramance/wiki/Body)
+- [Intelligence](https://github.com/deathaplenty/Auramance/wiki/Mind)
 - [Spirit](https://github.com/deathaplenty/Auramance/wiki/Spirit)
 # [Skills](https://github.com/deathaplenty/Auramance/wiki/Skills)
 ## Magic
