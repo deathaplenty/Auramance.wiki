@@ -4,3 +4,4 @@
 - [Saving Throws](https://github.com/deathaplenty/Auramance/wiki/Saving-Throws)
 - [Spell Casting](https://github.com/deathaplenty/Auramance/wiki/Spell-Casting)
 - [Currency](https://github.com/deathaplenty/Auramance/wiki/Currency)
+- [Morale](https://github.com/deathaplenty/Auramance/wiki/Morale)
