@@ -7,6 +7,9 @@
 - [Strength](https://github.com/deathaplenty/Auramance/wiki/Strength)
 - [Intelligence](https://github.com/deathaplenty/Auramance/wiki/Intelligence)
 - [Spirit](https://github.com/deathaplenty/Auramance/wiki/Spirit)
+- [Perception](https://github.com/deathaplenty/Auramance/wiki/Perception)
+- [Speed](https://github.com/deathaplenty/Auramance/wiki/Speed)
+- [Charisma](https://github.com/deathaplenty/Auramance/wiki/Charisma)
 # [Skills](https://github.com/deathaplenty/Auramance/wiki/Skills)
 ## Magic
 - [Auramancy](https://github.com/deathaplenty/Auramance/wiki/Auramancy)
