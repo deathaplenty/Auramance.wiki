@@ -4,7 +4,7 @@ If a skill has a 0 value, it cannot be performed, gives no bonuses, cannot succe
 
 
 # Rolls and Checks
-Typically one skill will be used offensively and another will be used in defense of that. An example might be one-handed and dodge. This is how rolls typically go:
+Typically one skill will be used offensively and another will be used in defense of that. An example might be one-handed and evasion. This is how rolls typically go:
 
 # Base Rules
 - rolls as a base require a roll of 11 or higher on a 20-sided die to succeed
