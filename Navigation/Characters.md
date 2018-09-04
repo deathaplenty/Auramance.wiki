@@ -24,6 +24,12 @@
 ## Ranged
 - [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
 - [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
+## Utility
+- [Athletics](https://github.com/deathaplenty/Auramance/wiki/Athletics)
+- [Wordsmithing](https://github.com/deathaplenty/Auramance/wiki/Wordsmithing)
+- [Brewing](https://github.com/deathaplenty/Auramance/wiki/Brewing)
+- [Scribing](https://github.com/deathaplenty/Auramance/wiki/Scribing)
+- [Survival](https://github.com/deathaplenty/Auramance/wiki/Survival)
 # Species
 - [Human](https://github.com/deathaplenty/Auramance/wiki/Human)
 - [Elf](https://github.com/deathaplenty/Auramance/wiki/Elf)
