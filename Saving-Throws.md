@@ -1,3 +1,11 @@
-Saving throws are checks to specifically avoid some outcome.
-# Save vs Death
+Saving throws are checks to specifically avoid some outcome. The number by each type is the default check.
+# Save vs Death (21)
 Any time a character would take lethal damage, they may make a saving throw vs death. If it is successful, the character is reduced to 1 health. If it is unsuccessful, the user takes damage as normal.
+# Save vs Charm (17)
+Any time a character would be controlled by an outside force, they may make a saving throw vs charm. If it is successful, control is not lost.
+# Save vs Toxin (18)
+Any time a character would be infected with a toxic agent, be it venom or poison, they may make a saving throw vs toxin. If it is successful, they resist the toxin.
+# Save vs Burning (11)
+Any time a character is on fire, they may make a saving throw vs burning. If it is successful, they do not stay on fire. If it is not successful, they take damage.
+# Save vs Demoralize (20)
+Any time a character would lose their ability of rational thought (fear, panic, etc), they may make a saving throw vs demoralize. If it is successful, they shrug off those feelings of fear or panic.
