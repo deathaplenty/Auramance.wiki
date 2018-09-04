@@ -1,0 +1,1 @@
+This is a measure of how fast a character can move. This attribute affects turn order and how far a character can move in a turn. Characters with high speed also receive a bonus to the evasion skill.
