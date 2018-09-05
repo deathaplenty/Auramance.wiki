@@ -9,3 +9,5 @@ Any time a character would be infected with a toxic agent, be it venom or poison
 Any time a character is on fire, they may make a saving throw vs burning. If it is successful, they do not stay on fire. If it is not successful, they take damage.
 # Save vs Demoralize (20)
 Any time a character would lose their ability of rational thought (fear, panic, etc), they may make a saving throw vs demoralize. If it is successful, they shrug off those feelings of fear or panic.
+# Save vs Sleep(2)
+This check heavily depends on how tired the character is. For every hour after 8 waking hours, this check increases by one. If this check were to go past 20, the character loses consciousness and falls asleep. This happens at 27 hours awake.
