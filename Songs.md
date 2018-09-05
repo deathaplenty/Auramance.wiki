@@ -15,4 +15,4 @@ A collection of songs accounting great feats of Swordplay. These songs inspire l
 ### Summary
 A assorted collection of lullabies from many different cultures. These lullabies instill a peacefulness into their listeners, causing them to slow or fall asleep
 ### Effect
-Every 4th turn, listeners have to attempt a saving throw vs consciousness. If it fails, the character falls asleep for 4 to 8 turns. 
+Every 4th turn, listeners have to attempt a saving throw vs Sleep. If it fails, the character falls asleep for 4 to 8 turns. 
