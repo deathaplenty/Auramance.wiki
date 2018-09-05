@@ -1,7 +1,7 @@
 Songs are musical arrangements. Some songs are so well crafted, that they will inspire listeners.
 
 # Song List
-## Concert of the Brave
+## Concert of the Courageous
 ### Summary
 A collection of songs accounting the events of those who have done notable courageous acts. These songs inspire listeners and boost their morale.
 ### Effect
