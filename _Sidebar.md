@@ -2,4 +2,5 @@
 - [Mechanics](https://github.com/deathaplenty/Auramance/wiki/Mechanics)
 - [Spells](https://github.com/deathaplenty/Auramance/wiki/Spells)
 - [Skills](https://github.com/deathaplenty/Auramance/wiki/Skills)
+- [Songs](https://github.com/deathaplenty/Auramance/wiki/Songs)
 - [Items](https://github.com/deathaplenty/Auramance/wiki/Items)
