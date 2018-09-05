@@ -1,4 +1,4 @@
-This skill measures the character's ability to create useful liquid concoctions. At low skill levels, the character can make simple brews such as drinking alcohol and poisons. When this skill is combined with Auramancy, potions with magical effects can be created.
+This skill measures the character's ability to create useful liquid concoctions. At low skill levels, the character can make simple brews such as drinking alcohol and poisons. When this skill is combined with Development, potions with magical effects can be created.
 
 # Notable Ranks
 0. Cannot use this skill
