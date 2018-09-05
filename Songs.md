@@ -1,4 +1,4 @@
-Songs are musical arrangements. Some songs are so well crafted, that they will inspire listeners.
+Songs are musical arrangements. Some songs are so well crafted, that they will inspire listeners. Typically, songs have to be played continuously, but there are a few exceptions.
 
 # Song List
 ## Concert of the Courageous
@@ -22,6 +22,8 @@ This song stirs the hearts of nearby magical creatures.
 :musical_note: My dear Fae I beech of thee, smite this foe in front of me, bust a cap in his knee, so that I will not die you see :musical_note: - Beowick the Human Bard
 ### Effect
 The base check is 25 to draw a Fae into battle. This is modified by consultation, musicality and charisma. The formula goes as followed: [25 - charisma - consultation - (floor(musicality/2))]
+
+This song does not have to be played continuously.
 ### Requirements
 - 1 consultation
 - 1 musicality
