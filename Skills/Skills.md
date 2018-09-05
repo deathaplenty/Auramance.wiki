@@ -2,6 +2,30 @@ This game works on a skill-based system. Each skill ranges from 0-10, where 0 me
 
 If a skill has a 0 value, it cannot be performed, gives no bonuses, cannot successfully roll, etc.
 
+# Skill List
+## Magic
+- [Auramancy](https://github.com/deathaplenty/Auramance/wiki/Auramancy)
+- [Consultation](https://github.com/deathaplenty/Auramance/wiki/Consultation)
+- [Development](https://github.com/deathaplenty/Auramance/wiki/Development)
+- [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
+## Physical
+- [Empty-Handed](https://github.com/deathaplenty/Auramance/wiki/Empty-Handed)
+- [One-Handed](https://github.com/deathaplenty/Auramance/wiki/One-Handed)
+- [Two-Handed](https://github.com/deathaplenty/Auramance/wiki/Two-Handed)
+- [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
+## Ranged
+- [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
+- [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
+## Utility
+- [Athletics](https://github.com/deathaplenty/Auramance/wiki/Athletics)
+- [Wordsmithing](https://github.com/deathaplenty/Auramance/wiki/Wordsmithing)
+- [Brewing](https://github.com/deathaplenty/Auramance/wiki/Brewing)
+- [Scribing](https://github.com/deathaplenty/Auramance/wiki/Scribing)
+- [Survival](https://github.com/deathaplenty/Auramance/wiki/Survival)
+- [Musicality](https://github.com/deathaplenty/Auramance/wiki/Musicality)
+
+
+
 
 # Rolls and Checks
 Typically one skill will be used offensively and another will be used in defense of that. An example might be one-handed and evasion. This is how rolls typically go:
