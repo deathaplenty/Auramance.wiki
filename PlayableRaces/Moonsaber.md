@@ -10,7 +10,7 @@ Moonsabers, called "Moonsaber clan" by some, are a race of beings that are born 
 - Keen Senses
 - Evasion +1
 - Strength +1
-- Willpower -1
+- Spirit -1
 - Cannot Aim
 ### Passives for Tiger Form
 - Moonfangs
