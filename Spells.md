@@ -2,7 +2,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 
 # Offensive
 - [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
-- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word:-Death)
+- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word-Death)
 - [Silence](https://github.com/deathaplenty/Auramance/wiki/Silence)
 - [Charm](https://github.com/deathaplenty/Auramance/wiki/Charm)
 # Defensive
@@ -23,7 +23,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 ## Auramancy 3
 ## Auramancy 4
 ## Auramancy 5
-- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word:-Death)
+- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word-Death)
 ## Auramancy 6
 ## Auramancy 7
 ## Auramancy 8
