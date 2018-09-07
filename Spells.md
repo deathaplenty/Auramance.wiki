@@ -17,3 +17,15 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 # By Level
 ## Auramancy 1
 - [Light](https://github.com/deathaplenty/Auramance/wiki/Light-(Spell))
+- [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
+## Auramancy 2
+- [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
+## Auramancy 3
+## Auramancy 4
+## Auramancy 5
+- [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word:-Death)
+## Auramancy 6
+## Auramancy 7
+## Auramancy 8
+## Auramancy 9
+## Auramancy 10
