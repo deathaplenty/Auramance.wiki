@@ -16,4 +16,4 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 
 # By Level
 ## Auramancy 1
-- [Light]()
+- [Light](https://github.com/deathaplenty/Auramance/wiki/Light-(Spell))
