@@ -13,3 +13,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 # Utility
 - [Dispel](https://github.com/deathaplenty/Auramance/wiki/Dispel)
 - [Divine](https://github.com/deathaplenty/Auramance/wiki/Divine)
+
+# By Level
+## Auramancy 1
+- [Light]()
