@@ -1,22 +1,10 @@
 Spells are a structured and formulaic way to use magical energies. If you have any auramancy capability, then you can use spells directly. If you're more of the kind of adventurer to ask for the aid of the magical creatures nearby (consultation), You will be choosing the spells they can use. The required Auramancy level is also the amount of mana a spell costs. Don't expect strong spells in the early game.
-# Auramancy 1
+# Offensive
+# Defensive
+# Utility
+- [Light](../Light)
+- [Telekinesis](../Telekinesis)
 
-## Light
-### Effect
-  Summons a small orb of light in the character's hand
-### Cast Time
-  1 Action
-
-## Telekinesis
-### Summary
-  Allows the caster to effect objects at a distance to a minimal degree
-### Effect
-  Target item can be acted on with 1 newton of force for one turn. Subtract 1 mana from the aura for each subsequent turn 
-you take with this spell.
-### Cast Time
-  1 Action
-### Range
-  10 meters
 
 # Auramancy 2
 
