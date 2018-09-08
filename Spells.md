@@ -6,7 +6,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 - [Telekinesis](../Telekinesis)
 
 
-# Auramancy 2
+# WIP EVERYTHING BELOW IS TEMPORARY
 
 ## Harm
 ### Summary
