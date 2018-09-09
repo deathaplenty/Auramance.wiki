@@ -1,1 +1,0 @@
-This is a measure of a character's force of personality and appearance. Characters with high charisma have an easier time convincing other characters to do things.
