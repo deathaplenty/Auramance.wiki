@@ -23,6 +23,7 @@ If a skill has a 0 value, it cannot be performed, gives no bonuses, cannot succe
 - [Scribing](https://github.com/deathaplenty/Auramance/wiki/Scribing)
 - [Survival](https://github.com/deathaplenty/Auramance/wiki/Survival)
 - [Musicality](https://github.com/deathaplenty/Auramance/wiki/Musicality)
+- [Stealth](https://github.com/deathaplenty/Auramance/wiki/Stealth)
 
 
 
