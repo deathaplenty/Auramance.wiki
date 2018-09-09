@@ -1,5 +1,6 @@
 Spells are a structured and formulaic way to use magical energies. If you have any auramancy capability, then you can use spells directly. If you're more of the kind of adventurer to ask for the aid of the magical creatures nearby (consultation), You will be choosing the spells they can use. The required Auramancy level is also the amount of mana a spell costs. Don't expect strong spells in the early game.
 # Offensive
+- [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
 # Defensive
 # Utility
 - [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
@@ -8,15 +9,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 
 # WIP EVERYTHING BELOW IS TEMPORARY
 
-## Harm
-### Summary
-  A simple spell that will generically harm the target in some way. Due to its simple nature, it is easy to learn and cheap to cast.
-### Effect
-  1d4 Magic Damage
-### Cast Time
-  2 actions
-### Range
-  30 meters
+
 
 # Auramancy 3
 # Auramancy 4
