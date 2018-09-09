@@ -4,25 +4,25 @@ If a skill has a 0 value, it cannot be performed, gives no bonuses, cannot succe
 
 # Skill List
 ## Magic
-- [Auramancy](../Auramancy)
-- [Consultation](../Consultation)
-- [Development](../Development)
-- [Resistance](../Resistance)
+- [Auramancy](https://github.com/deathaplenty/Auramance/wiki/Auramancy)
+- [Consultation](https://github.com/deathaplenty/Auramance/wiki/Consultation)
+- [Development](https://github.com/deathaplenty/Auramance/wiki/Development)
+- [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
 ## Physical
-- [Empty-Handed](../Empty-Handed)
-- [One-Handed](../One-Handed)
-- [Two-Handed](../Two-Handed)
-- [Evasion](../Evasion)
+- [Empty-Handed](https://github.com/deathaplenty/Auramance/wiki/Empty-Handed)
+- [One-Handed](https://github.com/deathaplenty/Auramance/wiki/One-Handed)
+- [Two-Handed](https://github.com/deathaplenty/Auramance/wiki/Two-Handed)
+- [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
 ## Ranged
-- [Aiming](../Aiming)
-- [Throwing](../Throwing)
+- [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
+- [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
 ## Utility
-- [Athletics](../Athletics)
-- [Wordsmithing](../Wordsmithing)
-- [Brewing](../Brewing)
-- [Scribing](../Scribing)
-- [Survival](../Survival)
-- [Musicality](../Musicality)
+- [Athletics](https://github.com/deathaplenty/Auramance/wiki/Athletics)
+- [Wordsmithing](https://github.com/deathaplenty/Auramance/wiki/Wordsmithing)
+- [Brewing](https://github.com/deathaplenty/Auramance/wiki/Brewing)
+- [Scribing](https://github.com/deathaplenty/Auramance/wiki/Scribing)
+- [Survival](https://github.com/deathaplenty/Auramance/wiki/Survival)
+- [Musicality](https://github.com/deathaplenty/Auramance/wiki/Musicality)
 
 
 
