@@ -2,8 +2,8 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 # Offensive
 # Defensive
 # Utility
-- [Light](../Light)
-- [Telekinesis](../Telekinesis)
+- [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
+- [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
 
 
 # WIP EVERYTHING BELOW IS TEMPORARY
