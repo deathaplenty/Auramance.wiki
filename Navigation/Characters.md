@@ -5,12 +5,10 @@
 - Don't forget to change your save check values after you set your stats
 # [Stats](https://github.com/deathaplenty/Auramance/wiki/Stats)
 - [Health](https://github.com/deathaplenty/Auramance/wiki/Health)
-- [Strength](https://github.com/deathaplenty/Auramance/wiki/Strength)
-- [Intelligence](https://github.com/deathaplenty/Auramance/wiki/Intelligence)
+- [Body](https://github.com/deathaplenty/Auramance/wiki/Body)
+- [Mind](https://github.com/deathaplenty/Auramance/wiki/Mind)
 - [Spirit](https://github.com/deathaplenty/Auramance/wiki/Spirit)
-- [Perception](https://github.com/deathaplenty/Auramance/wiki/Perception)
-- [Speed](https://github.com/deathaplenty/Auramance/wiki/Speed)
-- [Charisma](https://github.com/deathaplenty/Auramance/wiki/Charisma)
+
 # [Skills](https://github.com/deathaplenty/Auramance/wiki/Skills)
 # Species
 - [Human](https://github.com/deathaplenty/Auramance/wiki/Human)
