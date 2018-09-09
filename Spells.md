@@ -3,42 +3,11 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 - [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
 - [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word-Death)
 # Defensive
+- [Ressurection](https://github.com/deathaplenty/wiki/Ressurection)
 # Utility
 - [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
 - [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
 
-
-# WIP EVERYTHING BELOW IS TEMPORARY
-
-
-
-# Auramancy 3
-# Auramancy 4
-# Auramancy 5
-
-## Power Word: Death
-  A dangerous and powerful spell. The simple utterance of a specific word with malevolent intent will throw both user and target into a sudden and painful death.
-# Effect
-  Kills user and target
-# Cast Time
-  1 Action
-
-# Auramancy 6
-# Auramancy 7
-# Auramancy 8
-# Auramancy 9
-# Auramancy 10
-
-## Resurrection
-### Summary
-Bringing the dead back to life is a difficult, long, and expensive task with several restrictions.
-### Effect
-Revives a character with 1 health.
-# Cast Time
-10 actions
-# Requirements
-- The Corpse is not more than 4 hours deceased, depending on climate
-- Must meet a check to succeed: 21 - Intelligence
 
 
 
