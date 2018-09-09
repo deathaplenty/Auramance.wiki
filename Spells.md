@@ -4,22 +4,16 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 - [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word-Death)
 # Defensive
 - [Ressurection](https://github.com/deathaplenty/Auramance/wiki/Ressurection)
-# Utility
-- [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
-- [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
-
-
-
-
-# WIP EVERYTHING BELOW HERE IS TEMPORARY
-- [Silence](https://github.com/deathaplenty/Auramance/wiki/Silence)
-- [Charm](https://github.com/deathaplenty/Auramance/wiki/Charm)
-# Defensive
 - [Healing](https://github.com/deathaplenty/Auramance/wiki/Healing)
 - [Resurrection](https://github.com/deathaplenty/Auramance/wiki/Resurrection)
 - [Absorption](https://github.com/deathaplenty/Auramance/wiki/Absorption)
 - [Nullification](https://github.com/deathaplenty/Auramance/wiki/Nullification)
 # Utility
+- [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
+- [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
+- [Silence](https://github.com/deathaplenty/Auramance/wiki/Silence)
+- [Charm](https://github.com/deathaplenty/Auramance/wiki/Charm)
 - [Dispel](https://github.com/deathaplenty/Auramance/wiki/Dispel)
 - [Divine](https://github.com/deathaplenty/Auramance/wiki/Divine)
+
 
