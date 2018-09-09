@@ -3,7 +3,7 @@ Spells are a structured and formulaic way to use magical energies. If you have a
 - [Harm](https://github.com/deathaplenty/Auramance/wiki/Harm)
 - [Power Word: Death](https://github.com/deathaplenty/Auramance/wiki/Power-Word-Death)
 # Defensive
-- [Ressurection](https://github.com/deathaplenty/wiki/Ressurection)
+- [Ressurection](https://github.com/deathaplenty/Auramance/wiki/Ressurection)
 # Utility
 - [Light](https://github.com/deathaplenty/Auramance/wiki/Light)
 - [Telekinesis](https://github.com/deathaplenty/Auramance/wiki/Telekinesis)
