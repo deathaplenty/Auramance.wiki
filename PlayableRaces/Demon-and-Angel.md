@@ -6,13 +6,13 @@ All
 
 ## Ethereal
 Demons and Angels can be ethereal or corporeal. An ethereal can become corporeal, but not the other way around.
-'Ethereal'
+###Ethereal
   - Cannot be harmed by physical damage
   - Lose life if Aura is overtaxed
   - Cannot equip anything but items in the hands
   - Cannot hold an inventory
 
-'Corporeal'
+###Corporeal
   - A normal style character
 
 ## Affinity
