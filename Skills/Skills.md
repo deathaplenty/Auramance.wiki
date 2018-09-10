@@ -7,15 +7,20 @@ If a skill has a 0 value, it cannot be increased via level up until the characte
 - [Auramancy](https://github.com/deathaplenty/Auramance/wiki/Auramancy)
 - [Consultation](https://github.com/deathaplenty/Auramance/wiki/Consultation)
 - [Development](https://github.com/deathaplenty/Auramance/wiki/Development)
-- [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
-## Physical
+
+## Melee
 - [Empty-Handed](https://github.com/deathaplenty/Auramance/wiki/Empty-Handed)
 - [One-Handed](https://github.com/deathaplenty/Auramance/wiki/One-Handed)
 - [Two-Handed](https://github.com/deathaplenty/Auramance/wiki/Two-Handed)
-- [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
+
 ## Ranged
 - [Aiming](https://github.com/deathaplenty/Auramance/wiki/Aiming)
 - [Throwing](https://github.com/deathaplenty/Auramance/wiki/Throwing)
+## Defense
+- [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
+- [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
+- [Parry](https://github.com/deathaplenty/Auramance/wiki/Parry)
+- [Block](https://github.com/deathaplenty/Auramance/wiki/Block)
 ## Utility
 - [Athletics](https://github.com/deathaplenty/Auramance/wiki/Athletics)
 - [Wordsmithing](https://github.com/deathaplenty/Auramance/wiki/Wordsmithing)
