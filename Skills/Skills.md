@@ -9,7 +9,7 @@ If a skill has a 0 value, it cannot be increased via level up until the characte
 - [Development](https://github.com/deathaplenty/Auramance/wiki/Development)
 
 ## Melee
-- [Empty-Handed](https://github.com/deathaplenty/Auramance/wiki/Empty-Handed)
+- [Martial Arts](https://github.com/deathaplenty/Auramance/wiki/Martial-Arts)
 - [One-Handed](https://github.com/deathaplenty/Auramance/wiki/One-Handed)
 - [Two-Handed](https://github.com/deathaplenty/Auramance/wiki/Two-Handed)
 
