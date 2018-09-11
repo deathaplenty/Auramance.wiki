@@ -20,7 +20,7 @@ If a skill has a 0 value, it cannot be increased via level up until the characte
 - [Evasion](https://github.com/deathaplenty/Auramance/wiki/Evasion)
 - [Resistance](https://github.com/deathaplenty/Auramance/wiki/Resistance)
 - [Parry](https://github.com/deathaplenty/Auramance/wiki/Parry)
-- [Block](https://github.com/deathaplenty/Auramance/wiki/Block)
+
 ## Utility
 - [Athletics](https://github.com/deathaplenty/Auramance/wiki/Athletics)
 - [Wordsmithing](https://github.com/deathaplenty/Auramance/wiki/Wordsmithing)
